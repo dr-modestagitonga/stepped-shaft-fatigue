@@ -76,7 +76,7 @@ To cite it, use the "Cite this repository" button on GitHub or [CITATION.cff](CI
 
 ## Related paper
 
-M. Gitonga, "Fatigue life of stepped shafts with circular, elliptical and superelliptical shoulder fillets under variable-amplitude bending: a finite-element and critical-distance study," preprint, December 2026. [Read the PDF](paper/Gitonga_2026_Stepped_Shaft_Fatigue.pdf).
+M. Gitonga, "Fatigue life of stepped shafts with circular, elliptical and superelliptical shoulder fillets under variable-amplitude bending: a finite-element and critical-distance study," preprint, December 2026. DOI: [10.6084/m9.figshare.35466838](https://doi.org/10.6084/m9.figshare.35466838). [Read the PDF](paper/Gitonga_2026_Stepped_Shaft_Fatigue.pdf).
 
 The preprint has not been peer reviewed. It is shared under CC BY 4.0; the code in this repository keeps its own licence. The paper's own simulation and analysis scripts are not in this repository.
 
