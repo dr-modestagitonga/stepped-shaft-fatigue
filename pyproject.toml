@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stepped-shaft-fatigue"
+version = "1.0.0"
+description = "Stress concentration, rainflow counting and cumulative damage for stepped shafts in variable-amplitude bending"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Modesta Gitonga" }]
+keywords = ["fatigue", "rainflow", "stress-concentration", "machine-design", "structural-integrity", "mechanical-engineering", "python"]
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.4", "matplotlib>=3.8"]
+
+[project.urls]
+Repository = "https://github.com/dr-modestagitonga/stepped-shaft-fatigue"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+py-modules = ["stepped_shaft_fatigue"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B905"]
